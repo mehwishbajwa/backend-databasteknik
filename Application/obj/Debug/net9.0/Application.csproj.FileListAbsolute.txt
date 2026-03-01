@@ -1,0 +1,11 @@
+C:\Projects\databasteknik\backend-databasteknik\Application\bin\Debug\net9.0\Application.deps.json
+C:\Projects\databasteknik\backend-databasteknik\Application\bin\Debug\net9.0\Application.dll
+C:\Projects\databasteknik\backend-databasteknik\Application\bin\Debug\net9.0\Application.pdb
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\Application.AssemblyInfoInputs.cache
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\Application.AssemblyInfo.cs
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\Application.csproj.CoreCompileInputs.cache
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\Application.dll
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\refint\Application.dll
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\Application.pdb
+C:\Projects\databasteknik\backend-databasteknik\Application\obj\Debug\net9.0\ref\Application.dll

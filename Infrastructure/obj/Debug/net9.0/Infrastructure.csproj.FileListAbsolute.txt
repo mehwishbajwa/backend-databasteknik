@@ -1,0 +1,14 @@
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\bin\Debug\net9.0\Infrastructure.deps.json
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\bin\Debug\net9.0\Infrastructure.dll
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\bin\Debug\net9.0\Infrastructure.pdb
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfo.cs
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.dll
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\refint\Infrastructure.dll
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.pdb
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\ref\Infrastructure.dll
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\bin\Debug\net9.0\Infrastructure.runtimeconfig.json
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Projects\databasteknik\backend-databasteknik\Infrastructure\obj\Debug\net9.0\Infrastructure.genruntimeconfig.cache
